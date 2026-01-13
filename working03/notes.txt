@@ -1,0 +1,10 @@
+Leader-based directed growth
+- DBM-inspired field bias
+- Fractal noise for micro-detail
+- Aggressive branch pruning
+
+
+
+
+
+Instant return stroke that flashes full height
